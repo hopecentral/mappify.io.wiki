@@ -1,3 +1,7 @@
+# Install
+To install the plugin to your Rock RMS server, you will need to download latest release `melbourne.hopecentral.Mappify.dll` file and paste it into the `bin` folder of your `wwwroot` (This is normally found within `C:\inetpub`), doing this will trigger Rock RMS to rebuild and restart (may take a few minutes). That's it, now on the setup.
+_Note: Don't use the `.plugin` file, this will only be used if I decide to add it the Rock Shop_
+
 # Setup
 ## mappify.io
 You will need to signup for a [mappify.io](http://mappify.io) free account, you just need an email address and to setup a password. Once you have confirmed your email address (check your junk mail) and signed in, the account provides you with an API Key and unrestricted access to their service. No need to add credit card details as the free account gives you a generous 2500 api calls per day, which should be more than enough for the average Aussie church using the service.  Copy the API key as you'll need it in Rock.
