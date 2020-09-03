@@ -1,5 +1,5 @@
 # Install
-To install the plugin to your Rock RMS server, you will need to download latest release `melbourne.hopecentral.Mappify.dll` file and paste it into the `bin` folder of your `wwwroot` (This is normally found within `C:\inetpub`), doing this will trigger Rock RMS to rebuild and restart (may take a few minutes). That's it, now on the setup.
+To install the plugin to your Rock RMS server, you will need to download latest release `melbourne.hopecentral.Mappify.dll` file and paste it into the `bin` folder of your `wwwroot` (This is normally found within `C:\inetpub`), doing this will trigger Rock RMS to rebuild and restart (may take a few minutes). That's it, now onto the setup.
 
 _Note: Don't use the `.plugin` file, this will only be used if I decide to add the plugin to the Rock Shop_
 
